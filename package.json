@@ -48,11 +48,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "git+ssh://git@github.com-legendinn/legendinn/order-profit-analyzer.git"
   },
   "bugs": {
-    "url": ""
+    "url": "https://github.com/legendinn/order-profit-analyzer/issues"
   },
+  "homepage": "https://github.com/legendinn/order-profit-analyzer#readme",
   "devDependencies": {
     "@types/jest": "^29.5.12",
     "@types/node": "^20.11.0",
